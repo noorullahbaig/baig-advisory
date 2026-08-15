@@ -1,5 +1,7 @@
 ---
 import '../styles/global.css';
+import { Image } from 'astro:assets';
+import founderPhoto from '../assets/jawad-baig-cropped.png';
 
 const linkedinUrl = 'https://www.linkedin.com/in/jawadbaig/';
 const currentYear = '2026';
@@ -252,7 +254,18 @@ const interestOptions = [
 
           <div class="about-ledger reveal">
             <div class="about-founder">
-              <img src="/assets/jawad-baig-cropped.png" alt="Jawad Baig, Founder and Principal Advisor" width="3011" height="3011" loading="lazy" />
+              <Image
+                src={founderPhoto}
+                alt="Jawad Baig, Founder and Principal Advisor"
+                width={800}
+                height={800}
+                densities={[1, 1.5, 2]}
+                quality={92}
+                format="webp"
+                loading="eager"
+                decoding="async"
+                fetchpriority="high"
+              />
               <div class="about-ledger__intro">
                 <h3>Jawad Baig</h3>
                 <p>Founder &amp; Principal Advisor</p>
